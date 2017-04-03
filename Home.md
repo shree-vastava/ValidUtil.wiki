@@ -6,6 +6,8 @@ A utility library that does the following things:
 * Validate text for any no of digits
 * Fancy Progress Dialog
 
+[Watch it in action here](https://www.youtube.com/watch?v=GYuSOIA-toA)
+
 # How to add
     compile 'com.github.shree-vastava:ValidUtil:v1.0'
 
